@@ -1,0 +1,35 @@
+name: Release launcher
+on:
+  push:
+    branches: [main]
+    paths: ['launcher/**']
+  workflow_dispatch:
+    inputs:
+      promote_v12:
+        type: boolean
+        default: false
+        description: Select the verified bootstrap ZIP after Android consumer tests
+      chat_id:
+        type: string
+        default: unknown
+        description: Originating BB chat
+permissions:
+  contents: write
+concurrency:
+  group: launcher-main
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Package, verify anonymous release and select launcher
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROMOTE_V12: ${{ inputs.promote_v12 }}
+          CHAT_ID: ${{ inputs.chat_id }}
+        run: python3 tools/release.py

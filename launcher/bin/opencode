@@ -1,0 +1,6 @@
+#!/bin/sh
+# Keep serve/version/auth behavior and executable unchanged; observe only ACP.
+if [ "${1:-}" = acp ]; then
+  exec node /opt/ondev/src/acp-peer.mjs "$@"
+fi
+exec /usr/local/bin/opencode "$@"

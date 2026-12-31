@@ -1,0 +1,33 @@
+{
+  "baseVersion": 10,
+  "requires": {
+    "bb-runtime.json": "fabbefda63ded5db7db5c29de62d329b3a0935764cbb124ad9d9dcdf882fdf8c",
+    "linux-runtime.json": "5690fdabf53e5f46f939377a6490625b759068377dab4d2d156dc4eeda9db12a",
+    "rootfs-version.json": "f771b005e596d4677c88910f3531a2fcf438596606106522d8990b8ce34d187c",
+    "package.json": "c40abe3c3d1260ef529102e036ec92786e05536e17ee95cb384a7a30c1f521ef"
+  },
+  "files": [
+    "bin/opencode",
+    "bin/shizuku-client.mjs",
+    "package.json",
+    "public/index.html",
+    "skills/gh-oauth-login/SKILL.md",
+    "skills/publish/SKILL.md",
+    "skills/publish/scripts/publish-check.mjs",
+    "skills/publish/scripts/screenshot.mjs",
+    "skills/shizuku/SKILL.md",
+    "src/acp-caller.mjs",
+    "src/acp-metadata.mjs",
+    "src/acp-patch.mjs",
+    "src/acp-peer.mjs",
+    "src/acp-probe-fix.mjs",
+    "src/activity.js",
+    "src/bb-runtime.js",
+    "src/config.js",
+    "src/plugins.js",
+    "src/server.js",
+    "src/setup.js",
+    "src/supervisor.js",
+    "start.sh"
+  ]
+}
