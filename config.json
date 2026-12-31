@@ -3,7 +3,7 @@
   "autoUpdate": true,
   "enableRootfsUpdates": true,
   "debug": {},
-  "launcher": {"version": 11, "url": "https://github.com/nafnann6/CodeOndev/releases/download/launcher-v11/launcher-v11.json", "sha256": "c91d4f49659758c1d3c7286468fc593169cbfebe9afb0bd965a7756bb8fc1fdf"},
+  "launcher": {"version": 12, "url": "https://github.com/nafnann6/CodeOndev/releases/download/launcher-v12/launcher-v12.zip", "sha256": "12bf0aee7e123e48281f445b98cd8b0881be3a72eabaf9de200ba6819d00e6f4"},
   "pluginManifestVersion": 1,
   "plugins": {
     "login-kit": {
