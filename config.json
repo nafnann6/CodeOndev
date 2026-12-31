@@ -3,7 +3,7 @@
   "autoUpdate": true,
   "enableRootfsUpdates": true,
   "debug": {},
-  "launcher": null,
+  "launcher": {"version": 11, "url": "https://github.com/nafnann6/CodeOndev/releases/download/launcher-v11/launcher-v11.json", "sha256": "c91d4f49659758c1d3c7286468fc593169cbfebe9afb0bd965a7756bb8fc1fdf"},
   "pluginManifestVersion": 1,
   "plugins": {
     "login-kit": {
