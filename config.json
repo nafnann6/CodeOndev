@@ -1,5 +1,5 @@
 {
-  "showChatGPTLogin": false,
+  "showChatGPTLogin": true,
   "pluginManifestVersion": 1,
   "plugins": {
     "login-kit": {
