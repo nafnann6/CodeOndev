@@ -1,5 +1,9 @@
 {
   "showChatGPTLogin": true,
+  "autoUpdate": true,
+  "enableRootfsUpdates": true,
+  "debug": {},
+  "launcher": null,
   "pluginManifestVersion": 1,
   "plugins": {
     "login-kit": {
