@@ -15,9 +15,9 @@
       "autoUpdate": true
     },
     "play-review": {
-      "version": "0.1.0",
-      "url": "https://github.com/nafnann6/CodeOndev/releases/download/bb-plugin-play-review-v0.1.0/bb-plugin-play-review-0.1.0.tgz",
-      "sha256": "a41d8771bdc91a338fbbe6d0aff70b0b2e2b1523af00f6a21840d2bfe51fd4df",
+      "version": "0.1.1",
+      "url": "https://github.com/nafnann6/CodeOndev/releases/download/bb-plugin-play-review-v0.1.1/bb-plugin-play-review-0.1.1.tgz",
+      "sha256": "133431e778d31f73309726d0fa394d1b48a8323082343a9470b8d6b5272d3e4a",
       "bbVersion": "0.49.0",
       "pluginSdkVersion": "0.6.133",
       "autoUpdate": true
